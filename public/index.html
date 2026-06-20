@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jez Cabrera</title>
+    <link rel="stylesheet" href="/src/output.css" />
+    <script type="module" src="/src/main.js" defer></script>
+  </head>
+  <body class="h-full h- bg-[#111214] font-jetbrains text-xs md:text-base text-[#fcfcfc] m-12">
+    <!-- hero background gradient -->
+    <img
+      src="/public/assets/hero-background-gradient.jpg"
+      alt="hero background gradient"
+      class="absolute object-cover top-0 left-0 right-0 w-full max-h-[1024px] z-0" />
+    <!-- nav -->
+    <nav class="absolute z-10 top-0 left-0 right-0 p-12">
+      <div class="flex items-center justify-between">
+        <div id="clock-container" class="flex items-center gap-4 opacity-87">
+          <p>MNL, PH</p>
+          <div id="clock">00:00</div>
+        </div>
+        <p
+          class="font-semibold text-[#1350EB] absolute justify-center top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+          JEZ CABRERA
+        </p>
+        <!-- button -->
+        <a href="mailto:jezreelcabrera@gmail.com" class="flex items-center gap-4 opacity-87 hover:opacity-100 group">
+          GET IN TOUCH
+          <img
+            src="/public\assets\arrow-right-down.svg"
+            class="group-hover:-rotate-90 transition-transform duration-200 ease-in-out"
+            alt="arrow right down icon"
+        /></a>
+      </div>
+    </nav>
+
+    <main class="relative z-10">
+      <!-- hero -->
+      <section id="hero" class="mt-80">
+        <h1
+          class="flex justify-center items-center font-syne text-[2.625rem]/[120%] tracking-[-6%] md:text-[4.25rem]/none lg:text-[6.875rem]/none text-center max-w-[944px] mx-auto">
+          Creative Mind with a Technical Eye.
+        </h1>
+        <p
+          class="flex justify-center items-center font-jetbrains text-center w-[60vw] lg:w-full mx-auto mt-2 opacity-60">
+          UI/UX Designer with marketing experience and front-end knowledge.
+        </p>
+      </section>
+      <!-- projects -->
+      <section id="projects" class="mt-60">
+        <h2 class="text-[#1350EB]">SELECTED WORK</h2>
+        <div id="projects" class="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
+          <photo-card
+            title="PayFlow Landing Page"
+            category="SaaS"
+            type="Landing Page"
+            image-src="/public/assets/payflow-landing-page-thumbnail.jpg"
+            alt-text="PayFlow landing page project thumbnail."></photo-card>
+          <photo-card
+            title="A Refreshing New Look"
+            category="Business"
+            type="Website Redesign"
+            image-src="/public/assets/paradise-website-redesign-thumbnail.png"
+            alt-text="PayFlow landing page project thumbnail."></photo-card>
+          <photo-card
+            title="Reimagining the Bookshelf"
+            category="E-commerce"
+            type="Website Redesign"
+            image-src="/public/assets/bookshelfph-website-redesign-thumbnail.jpg"
+            alt-text="PayFlow landing page project thumbnail."></photo-card>
+        </div>
+      </section>
+      <section id="about" class="mt-40">
+        <div id="about-container" class="grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-[#fcfcfc10] pt-12">
+          <div class="flex flex-col justify-between">
+            <div>
+              <h2 class="text-[#1350EB]">ABOUT ME</h2>
+              <h3 class="font-syne text-[1.625rem]/[120%] mt-4">Hello, I&apos;m Jez Cabrera.</h3>
+            </div>
+            <img
+              src="/public/assets/about-jez-cabrera-profile-photo.png"
+              alt="Jez Cabrera profile photo"
+              class="aspect-square object-cover w-full md:max-w-[240px] h-auto max-h-[250px] mt-4" />
+          </div>
+          <div>
+            <p class="font-jetbrains opacity-87">
+              A UI/UX designer who codes — crafting clean and minimal user-focused designs while keeping development
+              feasibility in mind. Bridging the gap between design and code.
+            </p>
+            <p class="font-jetbrains opacity-60 mt-4 md:mt-8">
+              After starting a career in marketing multimedia design, I&apos;ve come to a realization that good designs
+              should be solving real user and business problems, not just impress. This ignited my passion to pursue a
+              career in UI/UX and web design.
+            </p>
+            <p class="font-jetbrains opacity-60 mt-4 md:mt-8">
+              Holding a degree in Entertainment and Multimedia Computing gave me the foundation in front-end
+              development, which I&apos;ve been improving further, to better understand dev constraints.
+            </p>
+            <p class="font-jetbrains opacity-60 mt-4 md:mt-8">
+              After starting a career in marketing multimedia design, I&apos;ve come to a realization that good designs
+              should be solving real user and business problems, not just impress. This ignited my passion to pursue a
+              career in UI/UX and web design.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer class="mt-40">
+        <div class="lg:flex-col lg:justify-between lg:items-center border-t border-[#fcfcfc10] pt-80">
+          <div class="lg:flex-col lg:justify-center lg:items-center mb-40 lg:mb-60">
+            <h2
+              class="font-syne text-[1.625rem]/[120%] lg:text-[4.25rem]/none lg:text-center bg-linear-to-r from-[#fcfcfc] to-[#1350EB] bg-clip-text text-transparent">
+              Great Things Start with a Conversation.
+            </h2>
+            <div class="flex lg:justify-center items-center mt-4 lg:mt-8 gap-4">
+              <a
+                href="mailto:jezreelcabrera@gmail.com"
+                class="flex items-center gap-4 opacity-87 hover:opacity-100 group px-7 py-4 bg-[#1350EB] hover:bg-[#1350eb80] border border-[#fcfcfc20] rounded-xl">
+                GET IN TOUCH
+                <img
+                  src="/public\assets\arrow-right-down.svg"
+                  class="group-hover:-rotate-90 transition-transform duration-200 ease-in-out"
+                  alt="arrow right down icon"
+              /></a>
+              <a
+                href="https://www.linkedin.com/in/jezcabrera/"
+                class="flex items-center gap-4 opacity-87 hover:opacity-100 group px-7 py-4 border border-[#fcfcfc20] hover:bg-[#fcfcfc10] rounded-xl">
+                LINKEDIN
+                <img
+                  src="/public\assets\arrow-right-down.svg"
+                  class="group-hover:-rotate-90 transition-transform duration-200 ease-in-out"
+                  alt="arrow right down icon"
+              /></a>
+            </div>
+          </div>
+          <div class="lg:flex lg:items-center lg:justify-between">
+            <p class="font-jetbrains opacity-60">Copyright © 2026. All Rights Reserved.</p>
+            <p class="font-jetbrains opacity-60 lg:text-right">Designed & Developed by Jez Cabrera.</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

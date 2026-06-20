@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&family=Syne:wght@600&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-jetbrains: 'JetBrains Mono', IBM Plex Mono, DM Mono, monospace;
+    --font-syne: 'Syne', Poppins, Montserrat, sans-serif;
+    --text-primary: #fcfcfc;
+    --text-secondary: #1350EB;
+    --text-black: #111214;
+}
